@@ -45,6 +45,10 @@ links:
     description: S2OI/CHCRI
     website: https://www.cnblogs.com/Xiwon/
     image: https://pic.cnblogs.com/avatar/1597233/20231024084022.png
+  - title: RymCold
+    description: 个人博客
+    website: https://rymcold.github.io
+    image: https://raw.githubusercontent.com/RymCold/rymcold.github.io/main/assets/img/avatar.png
 menu:
     main: 
         weight: 4
@@ -54,7 +58,7 @@ menu:
 comments: false
 ---
 
-> 友联，施工中
+> 施工中，，
 
 <!-- To use this feature, add `links` section to frontmatter.
 
